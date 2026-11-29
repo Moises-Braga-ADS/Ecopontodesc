@@ -1,0 +1,44 @@
+
+📂 LISTA DE ARQUIVOS DO PROJETO:
+┌─────────┬──────────────────────────┬──────────────────┬────────┐
+│ (index) │ Arquivo                  │ Extensao         │ Linhas │
+├─────────┼──────────────────────────┼──────────────────┼────────┤
+│ 0       │ '.gitignore'             │ '(sem extensão)' │ 0      │
+│ 1       │ '.oxlintrc.json'         │ '.json'          │ 9      │
+│ 2       │ 'analisar-projeto.mjs'   │ '.mjs'           │ 54     │
+│ 3       │ 'index.html'             │ '.html'          │ 14     │
+│ 4       │ 'package-lock.json'      │ '.json'          │ 1806   │
+│ 5       │ 'package.json'           │ '.json'          │ 26     │
+│ 6       │ 'public\\favicon.svg'    │ '.svg'           │ 1      │
+│ 7       │ 'public\\icons.svg'      │ '.svg'           │ 25     │
+│ 8       │ 'README.md'              │ '.md'            │ 33     │
+│ 9       │ 'relatorio.txt'          │ '.txt'           │ 0      │
+│ 10      │ 'src\\App.css'           │ '.css'           │ 185    │
+│ 11      │ 'src\\App.tsx'           │ '.tsx'           │ 877    │
+│ 12      │ 'src\\assets\\hero.png'  │ '.png'           │ 0      │
+│ 13      │ 'src\\assets\\react.svg' │ '.svg'           │ 1      │
+│ 14      │ 'src\\assets\\vite.svg'  │ '.svg'           │ 2      │
+│ 15      │ 'src\\index.css'         │ '.css'           │ 112    │
+│ 16      │ 'src\\main.tsx'          │ '.tsx'           │ 11     │
+│ 17      │ 'tsconfig.app.json'      │ '.json'          │ 27     │
+│ 18      │ 'tsconfig.json'          │ '.json'          │ 8      │
+│ 19      │ 'tsconfig.node.json'     │ '.json'          │ 24     │
+│ 20      │ 'vite.config.ts'         │ '.ts'            │ 8      │
+└─────────┴──────────────────────────┴──────────────────┴────────┘
+
+📊 RESUMO POR EXTENSÃO:
+┌────────────────┬──────────┬─────────────┐
+│ (index)        │ Arquivos │ TotalLinhas │
+├────────────────┼──────────┼─────────────┤
+│ (sem extensão) │ 1        │ 0           │
+│ .json          │ 6        │ 1900        │
+│ .mjs           │ 1        │ 54          │
+│ .html          │ 1        │ 14          │
+│ .svg           │ 4        │ 29          │
+│ .md            │ 1        │ 33          │
+│ .txt           │ 1        │ 0           │
+│ .css           │ 2        │ 297         │
+│ .tsx           │ 2        │ 888         │
+│ .png           │ 1        │ 0           │
+│ .ts            │ 1        │ 8           │
+└────────────────┴──────────┴─────────────┘
