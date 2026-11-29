@@ -30,3 +30,10 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+
+## GitHub Pages deployment
+
+The deployment workflow uses the `PAGES_DEPLOY_TOKEN` repository secret to enable
+Pages when needed. Configure it with a personal access token that has Pages write
+permission for this repository. The workflow's `GITHUB_TOKEN` continues to handle
+the build artifact upload and deployment.
