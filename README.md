@@ -1,32 +1,28 @@
-# React + TypeScript + Vite
+# 🌱 EcoPontoDesc — Descarte Consciente
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicação web educativa e baseada em conhecimento para orientar o preparo seguro de resíduos, localizar pontos de coleta e incentivar a participação cidadã alinhada ao **ODS 12 (Consumo e Produção Responsáveis)** e à curricularização da extensão universitária na **FMU** (Resolução CNE/CES nº 7/2018).
 
-Currently, two official plugins are available:
+- **Aplicação online:** https://moises-braga-ads.github.io/Ecopontodesc/
+- **Repositório:** https://github.com/Moises-Braga-ADS/Ecopontodesc
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Sobre o Projeto de Extensão
 
-## React Compiler
+O **EcoPointDesc** (*Ecologia + Ponto + Descarte*) conecta os conhecimentos do curso de **Análise e Desenvolvimento de Sistemas (ADS)** às demandas socioambientais da comunidade, promovendo educação ambiental, prevenção à contaminação e apoio à economia circular.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Principais Funcionalidades
 
-## Expanding the Oxlint configuration
+- **Busca de pontos por CEP ou GPS:** inicia sem pontos exibidos até o usuário informar o CEP ou ativar o GPS, calculando distância e filtrando locais compatíveis com a categoria escolhida.
+- **Base de conhecimento e Zelador da Ecologia:** orienta como preparar materiais (eletrônicos, pilhas e baterias, óleo de cozinha, móveis e entulho, recicláveis) com alertas de segurança e boas práticas.
+- **Quiz Ecológico Inteligente e Recomendação Contextual:** cruza a categoria selecionada e as respostas do usuário para exibir recomendações contextuais e registrar métricas de visualização e clique via RPC no Supabase.
+- **Identificação, níveis e conformidade com a LGPD:** aplica minimização de dados, registro local de visitas, níveis de engajamento e controles de exportar JSON, limpar histórico e excluir dados.
+- **Resiliência e nuvem:** utiliza React, TypeScript e Vite com integração ao Supabase (PostgreSQL, RLS e RPCs) e *fallback* local no navegador para funcionar mesmo sem rede ou banco ativo.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## Tecnologias Utilizadas
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+- **Front-end:** React, TypeScript e Vite (`base: '/Ecopontodesc/'`)
+- **Banco de dados e autenticação:** Supabase (PostgreSQL, Row Level Security, RPCs e Auth)
+- **Deploy contínuo:** GitHub Actions e GitHub Pages
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Autor e Contexto Acadêmico
+
+Desenvolvido por **Moisés Braga** no âmbito das **Atividades Extensionistas Curriculares** do curso de **Análise e Desenvolvimento de Sistemas — FMU**.
