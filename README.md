@@ -7,7 +7,7 @@ Aplicação web educativa e baseada em conhecimento para orientar o preparo segu
 
 ## Sobre o Projeto de Extensão
 
-O **EcoPointDesc** (*Ecologia + Ponto + Descarte*) conecta os conhecimentos do curso de **Análise e Desenvolvimento de Sistemas (ADS)** às demandas socioambientais da comunidade, promovendo educação ambiental, prevenção à contaminação e apoio à economia circular.
+O **EcoPontoDesc** (*Ecologia + Ponto + Descarte*) conecta os conhecimentos do curso de **Análise e Desenvolvimento de Sistemas (ADS)** às demandas socioambientais da comunidade, promovendo educação ambiental, prevenção à contaminação e apoio à economia circular.
 
 ## Principais Funcionalidades
 
